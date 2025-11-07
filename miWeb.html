@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Personal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #000000;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+      background-color: #000000;
+      color: #ffffff;
+      padding: 50px 0;
+      text-align: center;
+    }
+    .section-title {
+      border-bottom: 3px solid #ff0000;
+      display: inline-block;
+      margin-bottom: 20px;
+      padding-bottom: 5px;
+    }
+    .project-card {
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      transition: 0.3s;
+    }
+    .project-card:hover {
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+    footer {
+      background-color: #001f3f;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gael Domínguez García</h1>
+    <p>Estudiante de Ingeniería de Software</p>
+  </header>
+
+  <section id="sobre-mi" class="container mt-5">
+    <h2 class="section-title">Sobre mí</h2>
+    <p>Soy estudiante de Ingeniería de Software con experiencia en desarrollo backend. Me llama la atención la programación estructurada, la arquitectura de software y la creación de sistemas eficientes y escalables. Me gusta combinar creatividad con lógica para construir soluciones tecnológicas funcionales y atractivas.</p>
+  </section>
+
+  <section id="proyectos" class="container mt-5">
+    <h2 class="section-title">Proyectos</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="project-card text-center">
+          <i class="fa-solid fa-lock fa-3x text-danger"></i>
+          <h4 class="mt-3">Sistema MFA OTP</h4>
+          <p>Aplicación con autenticación multifactor (Spring Boot + React) que utiliza códigos OTP enviados por correo electrónico.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card text-center">
+          <i class="fa-solid fa-book fa-3x text-primary"></i>
+          <h4 class="mt-3">Gestor de Biblioteca</h4>
+          <p>Sistema universitario para la gestión de préstamos, usuarios y disponibilidad de libros en tiempo real.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card text-center">
+          <i class="fa-solid fa-chalkboard-user fa-3x text-info"></i>
+          <h4 class="mt-3">Sistema de Tutorías Universitario</h4>
+          <p>Plataforma para la asignación, seguimiento y evaluación de tutorías académicas entre docentes y estudiantes universitarios.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="container mt-5 mb-5">
+    <h2 class="section-title">Contacto</h2>
+    <ul>
+      <li><i class="fa-solid fa-envelope text-danger"></i> zs23004703@estudiantes.uv.mx</li>
+      <li><i class="fa-brands fa-github text-dark"></i> <a href="https://github.com/Shtven" target="_blank">github.com/Shtven</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Gael Domínguez García. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
